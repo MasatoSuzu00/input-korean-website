@@ -4,3 +4,5 @@
 .visual{padding:34px 22px;min-height:520px}
 .phone{transform:rotate(2deg)}
 @media(max-width:800px){.hero h1{font-size:clamp(31px,7.7vw,46px)}.visual{min-height:470px;padding:26px 16px}}
+/* .hero p より優先して、端末内の注記を小さく保つ */
+.phone .demo-note{margin:0 0 4px;font-size:11px}
